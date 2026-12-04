@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "name": "ENG. AHMED ABDOELKREEM",
+  "nameAr": "المهندس أحمد عبد الكريم",
+  "headline": "Web & Application Developer · Founder & CEO",
+  "headlineAr": "مطور ويب وتطبيقات · مؤسس ومدير تنفيذي",
+  "summary": "Digital product builder and web & application developer. Founder & CEO of Branzar; founder and developer of Skillzoy Academy and Kassala Radio; developer of Mostagb Al Store and Tazkerti.",
+  "summaryAr": "مطور ويب وتطبيقات ومؤسس ومدير تنفيذي لـ Branzar، ومؤسس ومطور Skillzoy Academy وKassala Radio، ومطور متجر المستقبل وموقع وتطبيق Tazkerti.",
+  "photo": "./assets/developer-ahmed.webp",
+  "cv": "./cv.pdf",
+  "email": "ahmedmohammed1ab@gmail.com",
+  "phone": "0908280115",
+  "whatsapp": "https://wa.me/249924299798",
+  "location": "Sudan",
+  "education": {
+    "program": "Computer Science (Information Technology)",
+    "status": "In progress",
+    "statusAr": "قيد الدراسة"
+  },
+  "credentials": [
+    "Google Project Management Certificate",
+    "Project Management Principles & Practice",
+    "Project Governance & PMO",
+    "Agile Scrum Master (ASM)",
+    "Professional Scrum Master (PSM)",
+    "CompTIA Project+",
+    "Master Class for Corporate Entrepreneurs",
+    "PMP Training (PMI)"
+  ],
+  "projects": [
+    { "name": "Branzar", "role": "Founder & CEO", "url": "https://branzar.com" },
+    { "name": "Skillzoy Academy", "role": "Founder & Developer", "url": "https://skillzoy-academy.vercel.app" },
+    { "name": "Kassala Radio", "role": "Founder & Developer", "url": "https://kassala-radio.vercel.app" },
+    { "name": "Mostagb Al Store", "role": "Developer", "url": "https://mostagb-al-store.vercel.app" },
+    { "name": "Tazkerti", "role": "Developer", "url": "https://tazkerti.vercel.app" }
+  ]
+}

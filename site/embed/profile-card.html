@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,follow">
+  <title>Ahmed Abdoelkreem — Developer Profile</title>
+  <style>
+    *{box-sizing:border-box}html,body{min-height:100%;margin:0;background:transparent}body{padding:4px;color:#142b48;font-family:Inter,Arial,sans-serif}
+    .card{display:flex;align-items:center;gap:16px;min-height:142px;padding:16px;background:linear-gradient(135deg,#f8fafc,#eef3f8);border:1px solid #dce4ee;border-radius:19px;box-shadow:0 8px 24px rgba(22,54,91,.08)}
+    .avatar{width:78px;height:106px;flex:0 0 auto;object-fit:contain;object-position:center bottom;background:#e5edf5;border:3px solid #fff;border-radius:15px;box-shadow:0 6px 15px rgba(16,47,86,.12)}
+    .copy{min-width:0;flex:1}.kicker{margin:0 0 4px;color:#a17d3d;font-size:9px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}h1{margin:0;color:#102f56;font-size:clamp(13px,3.8vw,18px);line-height:1.35;letter-spacing:.015em}.role{margin:4px 0 0;color:#687991;font-size:11px;line-height:1.5}
+    .actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}.actions a{display:inline-flex;align-items:center;justify-content:center;min-height:31px;padding:0 10px;color:#fff;background:#102f56;border-radius:8px;font-size:9px;font-weight:800;text-decoration:none;transition:background .2s ease,transform .2s ease}.actions a:hover{background:#145da0;transform:translateY(-1px)}.actions a.secondary{color:#102f56;background:#eadbb9}.actions a.secondary:hover{background:#dfc992}
+    @media(max-width:390px){.card{gap:10px;padding:12px}.avatar{width:62px;height:90px}.role{font-size:10px}.actions a{min-height:29px;padding:0 8px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <article class="card">
+    <img class="avatar" src="../assets/developer-ahmed.webp" alt="Ahmed Abdoelkreem" width="1023" height="1532">
+    <div class="copy">
+      <p class="kicker">Developer profile</p>
+      <h1>ENG. AHMED ABDOELKREEM</h1>
+      <p class="role">Web &amp; Application Developer · Founder &amp; CEO</p>
+      <div class="actions"><a class="profile-link" href="../">View profile</a><a class="secondary cv-link" href="../cv.pdf" target="_blank" rel="noopener noreferrer">Download CV</a></div>
+    </div>
+  </article>
+  <script type="module">
+    const profileUrl = new URL('../profile.json', window.location.href);
+    const profileLink = document.querySelector('.profile-link');
+    const cvLink = document.querySelector('.cv-link');
+    const title = document.querySelector('h1');
+    const role = document.querySelector('.role');
+    const image = document.querySelector('.avatar');
+    fetch(profileUrl, { headers: { Accept: 'application/json' } })
+      .then((response) => { if (!response.ok) throw new Error('Profile data unavailable'); return response.json(); })
+      .then((profile) => {
+        title.textContent = profile.name || title.textContent;
+        role.textContent = profile.headline || role.textContent;
+        image.alt = profile.nameAr || profile.name || image.alt;
+        image.src = new URL(profile.photo || '../assets/developer-ahmed.webp', profileUrl).href;
+        profileLink.href = new URL('./', profileUrl).href;
+        cvLink.href = new URL(profile.cv || './cv.pdf', profileUrl).href;
+      })
+      .catch(() => {});
+  </script>
+</body>
+</html>
